@@ -1,1 +1,14 @@
 .directory
+
+# Ambiente virtual (específico da máquina)
+.venv/
+
+# Pasta de saída gerada pelo script
+saida/
+
+# Arquivos Excel de entrada
+*.xlsx
+
+# Cache do Python
+__pycache__/
+*.pyc
